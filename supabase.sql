@@ -1,0 +1,1 @@
+create table leads (id bigint generated always as identity primary key, email text not null, company text, role text, spend text, path text, created_at timestamptz default now()); alter table leads enable row level security;
