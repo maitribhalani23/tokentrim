@@ -2,6 +2,9 @@
 A free LLM cost calculator for engineers and founders who pay for LLM APIs.
 **Prices are samples and are not verified.**
 
+## Live Demo
+Try the live app here: https://tokentrim-tau-nine.vercel.app/
+
 ## Quick start
     npm install
     npm run dev      # http://localhost:3000
@@ -22,4 +25,4 @@ Import the GitHub repo in Vercel and add the variables above.
 4. Routing assumes 30% easy requests, which is a guess to test per workload.
 5. The committed discount is shown separately, so headline savings do not depend on buying from Meterline.
 
-TODO: live URL, 3 screenshots, demo video link.
+TODO: 3 screenshots, demo video link.
