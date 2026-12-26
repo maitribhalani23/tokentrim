@@ -26,3 +26,14 @@ Import the GitHub repo in Vercel and add the variables above.
 5. The committed discount is shown separately, so headline savings do not depend on buying from Meterline.
 
 TODO: 3 screenshots, demo video link.
+
+## Screenshots
+
+### 1. Workload Input Form
+![TokenTrim input form](screenshots/01-form.png)
+
+### 2. Yearly Savings & Breakdown
+![TokenTrim yearly savings results](screenshots/02-results.png)
+
+### 3. Share or Save Report
+![TokenTrim shareable report](screenshots/03-report.png)
