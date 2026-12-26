@@ -37,3 +37,7 @@ TODO: 3 screenshots, demo video link.
 
 ### 3. Share or Save Report
 ![TokenTrim shareable report](screenshots/03-report.png)
+
+## Demo Video
+Watch the quick walkthrough here: 
+https://drive.google.com/file/d/1SePT5wa6DipvdLJvwywNNpkBsDnQHfZ9/view?usp=sharing
